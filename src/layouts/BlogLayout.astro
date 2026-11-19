@@ -1,6 +1,7 @@
 ---
 // Plantilla común del blog. Los colores y modos claro/oscuro vienen de src/styles/tokens.css, igual que el CV.
 import '../styles/tokens.css';
+import Firma from '../components/Firma.astro';
 interface Props {
   title: string;
   description?: string;
@@ -24,7 +25,8 @@ const esHref = lang === 'es' ? Astro.url.pathname : altHref;
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title}</title>
-  <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
   {description && <meta name="description" content={description} />}
   <link rel="alternate" hreflang={lang === 'en' ? 'es' : 'en'} href={altHref} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,7 +55,7 @@ const esHref = lang === 'es' ? Astro.url.pathname : altHref;
 
   <header class="top">
     <div class="wrap">
-      <a class="name" href={homeHref}>Álvaro <em>Liébana</em></a>
+      <Firma href={homeHref} />
       <nav>
         <a href={cvHref}>{t.cv}</a>
         <a href={blogHref} aria-current="page">{t.blog}</a>
@@ -95,9 +97,9 @@ const esHref = lang === 'es' ? Astro.url.pathname : altHref;
 
   /* Cabecera: la banda azul de la portada */
   .top { background:var(--band); color:#f7f2e9; padding-block:22px; }
-  .top .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:12px; }
-  .top .name { font:500 22px/1.2 var(--f-display); letter-spacing:-.025em; text-decoration:none; }
-  .top .name em { font-style:normal; color:#eab08f; }
+  .top .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  /* Firma en negativo: la banda es marina en los dos temas */
+  .top { --firma-h:30px; --firma-tile:#eab08f; --firma-tilde:#13223f; --firma-ink:#f7f2e9; --firma-acento:#eab08f; }
   .top nav { display:flex; gap:18px; font:500 15px/1 var(--f-sans); }
   .top nav a { text-decoration:none; opacity:.85; }
   .top nav a:hover, .top nav a[aria-current="page"] { opacity:1; text-decoration:underline; text-decoration-color:#eab08f; text-decoration-thickness:1.5px; text-underline-offset:5px; }

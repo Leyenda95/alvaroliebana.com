@@ -2,6 +2,7 @@
 // CV interactivo: misma página que antes (public/index.html), ahora generada por Astro.
 // El HTML y el script son los de siempre; los colores y modos vienen de src/styles/tokens-cv.css.
 import '../styles/tokens-cv.css';
+import Firma from '../components/Firma.astro';
 ---
 <!doctype html>
 <html lang="es">
@@ -10,7 +11,8 @@ import '../styles/tokens-cv.css';
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="CV de Álvaro con divulgación selectiva.">
 <title>Álvaro · Currículum</title>
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
@@ -36,7 +38,8 @@ header{display:flex;flex-direction:column;gap:22px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:500 12px/1 var(--f-mono);color:var(--muted)}
 .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--melocoton);box-shadow:0 0 0 3px color-mix(in srgb,var(--melocoton) 20%,transparent)}
 h1{font:800 clamp(40px,7.5vw,64px)/1.1 var(--f-display);letter-spacing:-.03em;margin:0;text-wrap:balance}
-h1 em{font:500 1em/1.1 var(--f-display);letter-spacing:-.03em;color:var(--melocoton)}
+h1 em{font:500 1em/1.1 var(--f-display);letter-spacing:-.03em;color:var(--apellido)}
+.cv-firma{--firma-h:26px;align-self:flex-start;margin-bottom:6px}
 /* En el nombre la barra es algo más baja que la línea, para que no se solape si ocupa dos líneas */
 h1 .f{background:linear-gradient(var(--bar-h1),var(--bar-h1)) center/100% 78% no-repeat;--bar-h1:color-mix(in srgb,var(--redact) calc(var(--o)*100%),transparent)}
 .headline{font-size:18px;line-height:1.5;color:var(--muted);max-width:52ch;margin:0;text-wrap:pretty}
@@ -129,6 +132,7 @@ footer{border-top:1px solid var(--divider);padding-top:18px;font:400 12px/1.6 va
 <header>
   <div class="hero">
     <div class="hero-text">
+      <Firma href="/" class="cv-firma" />
       <div class="eyebrow" data-en="Open to new opportunities">Abierto a nuevas oportunidades</div>
       <h1><span class="f" data-t="0">Álvaro</span> <em><span class="f" data-t="1">Liébana Carrascosa</span></em></h1>
       <p class="headline"><span class="f" data-t="0" data-en="Product Engineer · Blockchain">Ingeniero de producto · Blockchain</span></p>
