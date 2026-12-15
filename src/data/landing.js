@@ -54,15 +54,15 @@ export const about = {
     {
       title: ['Privacidad', 'Privacy'],
       text: [
-        'Pruebas de conocimiento cero y divulgación selectiva sobre Midnight.',
-        'Zero-knowledge proofs and selective disclosure on Midnight.',
+        'Criptografía y regulación europea, de las pruebas de conocimiento cero a eIDAS.',
+        'Cryptography and EU regulation, from zero-knowledge proofs to eIDAS.',
       ],
     },
     {
       title: ['Producto', 'Product'],
       text: [
-        'Entender un problema, darle forma y llevarlo hasta el final.',
-        'Understanding a problem, shaping it and seeing it through.',
+        'Proyectos desarrollados de principio a fin, desde la idea hasta la entrega.',
+        'Projects developed end to end, from the first idea to delivery.',
       ],
     },
     {
@@ -81,7 +81,7 @@ export const work = {
     {
       name: 'Aegis',
       when: '2026',
-      role: ['Co-fundador, responsable de blockchain', 'Co-founder, blockchain lead'],
+      role: ['Responsable de blockchain', 'Blockchain lead'],
       text: [
         'Inteligencia de mercado colectiva para el pequeño comercio, sin rastrear a nadie. Diseñé la capa de privacidad en Compact, sobre Midnight: cada compra se demuestra con pruebas de conocimiento cero.',
         'Collective market intelligence for small retailers, without tracking anyone. I designed the privacy layer in Compact, on Midnight: each purchase is proven with zero-knowledge proofs.',
@@ -95,20 +95,20 @@ export const work = {
       when: '2026',
       role: ['Revisor de propuestas de financiación', 'Funding proposal reviewer'],
       text: [
-        'Evaluación de propuestas de financiación del ecosistema Cardano según su viabilidad técnica, presupuesto e impacto.',
-        'Assessing Cardano ecosystem funding proposals on technical feasibility, budget and impact.',
+        'Evaluación de propuestas del ecosistema Cardano relacionadas con MiCA y eIDAS, revisando su viabilidad dentro del marco europeo, además de la viabilidad técnica, el presupuesto y el impacto.',
+        'Assessing Cardano ecosystem proposals involving MiCA and eIDAS, reviewing their viability under the EU framework as well as their technical feasibility, budget and impact.',
       ],
-      tags: ['Cardano', ['Evaluación técnica', 'Technical review']],
+      tags: ['Cardano', 'MiCA', 'eIDAS'],
     },
     {
       name: 'Zunibal',
       when: '2021 – 2024',
       role: ['Arquitecto de soluciones e ingeniero de software', 'Solutions architect and software engineer'],
       text: [
-        'Sistemas acústicos para estimar biomasa desde boyas satelitales: algoritmos de detección y procesado de señal, y prototipos marinos con sensores, cámaras submarinas e instrumentación.',
-        'Acoustic systems for estimating biomass from satellite buoys: detection and signal processing algorithms, and marine prototypes with sensors, underwater cameras and instrumentation.',
+        'Contratos inteligentes en Solidity sobre Hyperledger Besu para la trazabilidad de la pesca: capturas, lotes, buques, fechas y zonas. También guardan hashes de los datos de boyas y sensores como prueba de integridad. Además, algoritmos para estimar biomasa con boyas satelitales.',
+        'Solidity smart contracts on Hyperledger Besu for fishing traceability: catches, batches, vessels, dates and areas. They also store hashes of buoy and sensor data as proof of integrity. Alongside that, algorithms to estimate biomass from satellite buoys.',
       ],
-      tags: ['DSP', ['Acústica', 'Acoustics'], ['Prototipos marinos', 'Marine prototypes']],
+      tags: ['Solidity', 'Hyperledger Besu', ['Trazabilidad', 'Traceability']],
     },
   ],
 };
@@ -131,42 +131,42 @@ export const path = {
       when: '2020',
       org: ['Agencia Estatal de Investigación', 'Spanish State Research Agency'],
       role: ['Ingeniero de infraestructura IoT', 'IoT infrastructure engineer'],
-      text: ['Una red cognitiva definida por software para optimizar y asegurar el tráfico IoT.', 'A software-defined cognitive network to optimise and secure IoT traffic.'],
+      text: ['Una red cognitiva definida por software para IoT, de la simulación al análisis del tráfico.', 'A software-defined cognitive network for IoT, from simulation to traffic analysis.'],
     },
     {
       icon: 'wave',
       when: '2021',
       org: ['Agencia Estatal de Investigación', 'Spanish State Research Agency'],
       role: ['Desarrollador de sistemas y procesado de señal', 'Systems and signal processing developer'],
-      text: ['Detección acústica submarina y astronomía multimensajero con telescopios de neutrinos.', 'Underwater acoustic detection and multi-messenger astronomy with neutrino telescopes.'],
+      text: ['Detección acústica submarina con telescopios de neutrinos (KM3NeT).', 'Underwater acoustic detection with neutrino telescopes (KM3NeT).'],
     },
     {
       icon: 'buoy',
       when: '2021 – 2024',
       org: ['Zunibal', 'Zunibal'],
       role: ['Arquitecto de soluciones e ingeniero de software', 'Solutions architect and software engineer'],
-      text: ['Sistemas acústicos para estimar biomasa desde boyas satelitales, del algoritmo al prototipo marino.', 'Acoustic systems for estimating biomass from satellite buoys, from the algorithm to the marine prototype.'],
+      text: ['Estimación de biomasa con boyas satelitales y contratos inteligentes sobre Hyperledger Besu para la trazabilidad de la pesca.', 'Biomass estimation with satellite buoys, and smart contracts on Hyperledger Besu for fishing traceability.'],
     },
     {
       icon: 'receipt',
       when: '2023 – 2026',
       org: ['Tricubo Technologies', 'Tricubo Technologies'],
       role: ['Arquitecto blockchain', 'Blockchain architect'],
-      text: ['Recibos privados y recompensas para retail, cifrados de extremo a extremo sobre Algorand.', 'Private receipts and rewards for retail, end-to-end encrypted on Algorand.'],
+      text: ['Recibos privados y recompensas para retail, cifrados de extremo a extremo sobre la blockchain de Algorand.', 'Private receipts and rewards for retail, end-to-end encrypted on the Algorand blockchain.'],
     },
     {
       icon: 'check',
       when: '2026',
       org: ['Project Catalyst', 'Project Catalyst'],
       role: ['Revisor de propuestas de financiación', 'Funding proposal reviewer'],
-      text: ['Evaluar propuestas del ecosistema Cardano y razonar cada evaluación.', 'Assessing Cardano ecosystem proposals and setting out the reasoning behind each assessment.'],
+      text: ['Evaluar propuestas del ecosistema Cardano: viabilidad técnica y encaje en la regulación europea, como MiCA y eIDAS.', 'Assessing Cardano ecosystem proposals: technical feasibility and viability under EU regulation such as MiCA and eIDAS.'],
     },
     {
       icon: 'shield',
       when: ['2026 – hoy', '2026 – today'],
       org: ['Aegis', 'Aegis'],
-      role: ['Co-fundador, responsable de blockchain', 'Co-founder, blockchain lead'],
-      text: ['Privacidad con pruebas de conocimiento cero sobre Midnight: cada compra se demuestra sin revelar quién la hizo.', 'Privacy with zero-knowledge proofs on Midnight: each purchase is proven without revealing who made it.'],
+      role: ['Responsable de blockchain', 'Blockchain lead'],
+      text: ['Privacidad con pruebas de conocimiento cero sobre la blockchain de Midnight: cada compra se demuestra sin revelar quién la hizo.', 'Privacy with zero-knowledge proofs on the Midnight blockchain: each purchase is proven without revealing who made it.'],
     },
   ],
 };
