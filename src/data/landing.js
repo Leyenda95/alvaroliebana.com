@@ -68,8 +68,8 @@ export const about = {
     {
       title: ['IA', 'AI'],
       text: [
-        'Agentes en el flujo de desarrollo, con tests y quality gates en CI.',
-        'Agents in the development workflow, with tests and CI quality gates.',
+        'Modelos de lenguaje y RAG en productos reales, y agentes en el flujo de desarrollo con quality gates en CI.',
+        'Language models and RAG in real products, and agents in the development workflow with CI quality gates.',
       ],
     },
   ],
@@ -91,14 +91,14 @@ export const work = {
       site: { href: 'https://aegis-midnight.vercel.app/', label: ['Web', 'Website'] },
     },
     {
-      name: 'Project Catalyst',
-      when: '2026',
-      role: ['Revisor de propuestas de financiación', 'Funding proposal reviewer'],
+      name: 'Sentients',
+      when: '2024 – 2025',
+      role: ['Ingeniero de inteligencia artificial', 'AI engineer'],
       text: [
-        'Evaluación de propuestas del ecosistema Cardano relacionadas con MiCA y eIDAS, revisando su viabilidad dentro del marco europeo, además de la viabilidad técnica, el presupuesto y el impacto.',
-        'Assessing Cardano ecosystem proposals involving MiCA and eIDAS, reviewing their viability under the EU framework as well as their technical feasibility, budget and impact.',
+        'Aplicación de IA conversacional en Google Cloud. Trabajé en los pipelines principales de IA en Python, integrando modelos de OpenAI, Google y Hugging Face, y colaboré en el componente RAG que le da memoria a largo plazo. También evalué modelos y preparé datos para fine-tuning.',
+        'Conversational AI application on Google Cloud. I worked on the core AI pipelines in Python, integrating models from OpenAI, Google and Hugging Face, and helped build the RAG component behind its long-term memory. I also evaluated models and prepared data for fine-tuning.',
       ],
-      tags: ['Cardano', 'MiCA', 'eIDAS'],
+      tags: ['Python', 'LLM', 'RAG'],
     },
     {
       name: 'Zunibal',
@@ -109,6 +109,16 @@ export const work = {
         'Solidity smart contracts on Hyperledger Besu for fishing traceability: catches, batches, vessels, dates and areas. They also store hashes of buoy and sensor data as proof of integrity. Alongside that, algorithms to estimate biomass from satellite buoys.',
       ],
       tags: ['Solidity', 'Hyperledger Besu', ['Trazabilidad', 'Traceability']],
+    },
+    {
+      name: 'Project Catalyst',
+      when: '2026',
+      role: ['Revisor de propuestas de financiación', 'Funding proposal reviewer'],
+      text: [
+        'Evaluación de propuestas del ecosistema Cardano relacionadas con MiCA y eIDAS, revisando su viabilidad dentro del marco europeo, además de la viabilidad técnica, el presupuesto y el impacto.',
+        'Assessing Cardano ecosystem proposals involving MiCA and eIDAS, reviewing their viability under the EU framework as well as their technical feasibility, budget and impact.',
+      ],
+      tags: ['Cardano', 'MiCA', 'eIDAS'],
     },
   ],
 };
@@ -148,8 +158,15 @@ export const path = {
       text: ['Estimación de biomasa con boyas satelitales y contratos inteligentes sobre Hyperledger Besu para la trazabilidad de la pesca.', 'Biomass estimation with satellite buoys, and smart contracts on Hyperledger Besu for fishing traceability.'],
     },
     {
+      icon: 'chat',
+      when: '2024 – 2025',
+      org: ['Sentients', 'Sentients'],
+      role: ['Ingeniero de inteligencia artificial', 'AI engineer'],
+      text: ['IA conversacional en Google Cloud: modelos de lenguaje, memoria a largo plazo con RAG y preparación de datos.', 'Conversational AI on Google Cloud: language models, long-term memory with RAG and data preparation.'],
+    },
+    {
       icon: 'receipt',
-      when: '2023 – 2026',
+      when: '2024 – 2026',
       org: ['Tricubo Technologies', 'Tricubo Technologies'],
       role: ['Arquitecto blockchain', 'Blockchain architect'],
       text: ['Recibos privados y recompensas para retail, cifrados de extremo a extremo sobre la blockchain de Algorand.', 'Private receipts and rewards for retail, end-to-end encrypted on the Algorand blockchain.'],

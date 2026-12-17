@@ -14,7 +14,7 @@ const logos = [
   { name: 'Project Catalyst', src: '/img/logos/catalyst.svg', href: 'https://projectcatalyst.io/' },
 ];
 const fonts = 'https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Hanken+Grotesk:wght@400..600&display=swap';
-const ticker = ['Midnight', 'Compact', 'Zero-knowledge', 'Algorand', 'Cardano', 'Solidity', 'Hyperledger Besu', 'Notion', 'TypeScript', 'Python', 'Rust', 'C/C++', 'Node.js', 'ClickUp', 'React', 'React Native', 'Docker', 'GitHub'];
+const ticker = ['Midnight', 'Compact', 'Zero-knowledge', 'Algorand', 'Cardano', 'Solidity', 'Hyperledger Besu', 'Notion', 'TypeScript', 'Python', 'RAG', 'Rust', 'C/C++', 'Node.js', 'ClickUp', 'React', 'React Native', 'Docker', 'GitHub'];
 // Dibujos a medida de los pilares, en el orden de about.pillars. La clase "a" lleva el color de acento:
 // privacidad: texto con trozos tachados (se ve solo lo que eliges mostrar)
 // producto: un garabato que se ordena hasta acabar en línea recta y en un punto (del problema al final)
@@ -29,6 +29,7 @@ const icons = {
   net: '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5V12m0 0-5.5 5M12 12l5.5 5"/>',
   wave: '<path d="M2 12h3l2-6 3 13 3-16 3 12 2-3h4"/>',
   buoy: '<path d="M12 3v5M8 8h8l2 8H6z"/><path d="M3 19.5c2 0 2 1.5 4.5 1.5S10 19.5 12 19.5s2 1.5 4.5 1.5 2.5-1.5 4.5-1.5"/>',
+  chat: '<path d="M4 4h16v12h-8l-5 4v-4H4z"/><path d="M8.500 10h.01M12 10h.01M15.500 10h.01"/>',
   receipt: '<path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/>',
   check: '<path d="M6 3h12v18H6z"/><path d="m9 12 2 2 4-4"/>',
   shield: '<path d="m12 3 8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/>',
@@ -366,7 +367,7 @@ const icons = {
 
   /* Proyectos */
   /* Tarjetas escalonadas como en producción, con línea fina y una sombra plana de la paleta en cada una */
-  .cards { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:26px; }
+  .cards { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:26px; }
   .card { --sombra-color:var(--marino); background:var(--papel); border:1px solid var(--line); border-radius:16px; padding:26px; box-shadow:7px 7px 0 var(--sombra-color); transition:transform .22s ease, box-shadow .22s ease; display:flex; flex-direction:column; gap:10px; }
   .card:nth-child(2) { --sombra-color:var(--melocoton); }
   .card:nth-child(3) { --sombra-color:var(--arcilla); }
