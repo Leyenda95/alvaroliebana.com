@@ -68,8 +68,8 @@ export const about = {
     {
       title: ['IA', 'AI'],
       text: [
-        'Modelos de lenguaje y RAG en productos reales, y agentes en el flujo de desarrollo con quality gates en CI.',
-        'Language models and RAG in real products, and agents in the development workflow with CI quality gates.',
+        'Modelos de lenguaje en productos reales, y agentes en el flujo de desarrollo con quality gates en CI.',
+        'Language models in real products, and agents in the development workflow with CI quality gates.',
       ],
     },
   ],
@@ -95,10 +95,10 @@ export const work = {
       when: '2024 – 2025',
       role: ['Ingeniero de inteligencia artificial', 'AI engineer'],
       text: [
-        'Aplicación de IA conversacional en Google Cloud. Trabajé en los pipelines principales de IA en Python, integrando modelos de OpenAI, Google y Hugging Face, y colaboré en el componente RAG que le da memoria a largo plazo. También evalué modelos y preparé datos para fine-tuning.',
-        'Conversational AI application on Google Cloud. I worked on the core AI pipelines in Python, integrating models from OpenAI, Google and Hugging Face, and helped build the RAG component behind its long-term memory. I also evaluated models and prepared data for fine-tuning.',
+        'Aplicación de IA conversacional en Google Cloud. Evalué modelos de lenguaje y variantes de prompts para distintas tareas, y construí pipelines para limpiar y dar formato a los datos de fine-tuning. También colaboré en el despliegue con Docker y CI/CD.',
+        'Conversational AI application on Google Cloud. I evaluated language models and prompt variants for different tasks, and built pipelines to clean and format the data for fine-tuning. I also contributed to the deployment with Docker and CI/CD.',
       ],
-      tags: ['Python', 'LLM', 'RAG'],
+      tags: ['LLM', 'Google Cloud', 'Docker'],
     },
     {
       name: 'Zunibal',
@@ -162,7 +162,7 @@ export const path = {
       when: '2024 – 2025',
       org: ['Sentients', 'Sentients'],
       role: ['Ingeniero de inteligencia artificial', 'AI engineer'],
-      text: ['IA conversacional en Google Cloud: modelos de lenguaje, memoria a largo plazo con RAG y preparación de datos.', 'Conversational AI on Google Cloud: language models, long-term memory with RAG and data preparation.'],
+      text: ['IA conversacional en Google Cloud: evaluación de modelos de lenguaje, preparación de datos y despliegue.', 'Conversational AI on Google Cloud: language model evaluation, data preparation and deployment.'],
     },
     {
       icon: 'receipt',

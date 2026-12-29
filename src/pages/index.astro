@@ -5,6 +5,7 @@ import LandingLayout from '../layouts/LandingLayout.astro';
 import T from '../components/T.astro';
 import CvMenu from '../components/CvMenu.astro';
 import Firma from '../components/Firma.astro';
+import Intro from '../components/Intro.astro';
 import { about, blog, contact, cvMenu, cvPdf, hero, links, nav, path, posts, work } from '../data/landing.js';
 
 const logos = [
@@ -14,7 +15,7 @@ const logos = [
   { name: 'Project Catalyst', src: '/img/logos/catalyst.svg', href: 'https://projectcatalyst.io/' },
 ];
 const fonts = 'https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Hanken+Grotesk:wght@400..600&display=swap';
-const ticker = ['Midnight', 'Compact', 'Zero-knowledge', 'Algorand', 'Cardano', 'Solidity', 'Hyperledger Besu', 'Notion', 'TypeScript', 'Python', 'RAG', 'Rust', 'C/C++', 'Node.js', 'ClickUp', 'React', 'React Native', 'Docker', 'GitHub'];
+const ticker = ['Midnight', 'Compact', 'Zero-knowledge', 'Algorand', 'Cardano', 'Solidity', 'Hyperledger Besu', 'Notion', 'TypeScript', 'Python', 'Rust', 'C/C++', 'Node.js', 'ClickUp', 'React', 'React Native', 'Docker', 'GitHub'];
 // Dibujos a medida de los pilares, en el orden de about.pillars. La clase "a" lleva el color de acento:
 // privacidad: texto con trozos tachados (se ve solo lo que eliges mostrar)
 // producto: un garabato que se ordena hasta acabar en línea recta y en un punto (del problema al final)
@@ -36,6 +37,7 @@ const icons = {
 };
 ---
 <LandingLayout fonts={fonts}>
+  <Intro />
   <header class="hero">
     <nav class="top wrap">
       <span class="firma-full"><Firma /></span>
